@@ -11,7 +11,7 @@ public class TesteLivro
         meuLivro.Valor = 35.99;
         meuLivro.Paginas = 208;
         meuLivro.Resumo = "Harry potter é coisa de nerd";
-        meuLivro.Autor = "Racista Rowling";
+        meuLivro.Autor = "JK Rowling";
         meuLivro.TipoCapa = "Capa Dura";
         System.out.println(meuLivro.Titulo + " foi escrito por " + meuLivro.Autor + " tem " + meuLivro.Paginas + " paginas");
 

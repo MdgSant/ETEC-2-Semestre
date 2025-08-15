@@ -3,4 +3,5 @@ public class Equipamento {
     String modelo;
     String tipo;
     String numeroSerie;
+    Cliente cliente;
 }

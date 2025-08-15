@@ -29,10 +29,12 @@ public class Tecnico {
         }
 
         //Método sem retorno que recebe parâmetro
-        void cadastrarTecnico(String nome, String email, String telefone){
+        void cadastrarTecnico(String nome/*, String email, String telefone*/){
                 this.nome = nome;
+                /*
                 this.email = email;
                 this.telefone = telefone;
+                */
         }
 
 }
